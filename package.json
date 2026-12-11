@@ -1,0 +1,15 @@
+{
+  "name": "split-the-bill",
+  "version": "1.0.0",
+  "description": "Split a bill between people from the command line.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test"
+  }
+}
